@@ -10,24 +10,21 @@
 
 ## 效果图
 
-<p align="center">
-  <img src="
-<img width="1919" height="1079" alt="1794463989850" src="/img/qq1" />
-" width="48%" alt="打卡成功后收到的邮件通知" />
-  &nbsp;
-  <img src="<img width="1915" height="976" alt="image" src="https://github.com/user-attachments/image/qq2.jpg" />" width="23%" alt="工学云里的签到记录" />
-</p>
-<p align="center">
-  <sub><b>左</b>：打完卡邮件直接到邮箱（可换成任意邮箱）　｜　<b>右</b>：工学云里就是一条正常签到记录</sub>
-</p>
-
 
 <p align="center">
-  <img src="img/collect-wall.jpg" width="72%" alt="许愿梦工网站界面（需求墙）" />
+  <img src="https://cdn.jsdelivr.net/gh/kaka-niu/gongxueyunClockIn@main/image/qq2.jpg" width="92%" alt="打卡成功：邮件通知 + 工学云签到记录" />
+</p>
+<p align="center">
+  <sub><b>打卡成功的证据链</b>：左边是打完后收到的邮件，右边是工学云 App 里 10 月 27 日的上、下班两条签到记录（累计 110 天）</sub>
+</p>
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/kaka-niu/gongxueyunClockIn@main/image/qq1.png" width="82%" alt="许愿梦工网站界面（需求墙）" />
 </p>
 <p align="center">
   <sub>网站界面：需求墙 —— 不用注册就能提想法，提交后直接留在页面上</sub>
 </p>
+
 
 ---
 
