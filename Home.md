@@ -26,7 +26,7 @@
 </p>
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/kaka-niu/gongxueyunClockIn@main/image/qq1.png" width="82%" alt="许愿梦工网站界面（需求墙）" />
+  <img src="https://cdn.jsdelivr.net/gh/kaka-niu/gongxueyunClockIn@main/image/qq1.png" width="82%" alt="许愿墙" />
 </p>
 <p align="center">
   <sub>网站界面：需求墙 —— 不用注册就能提想法，提交后直接留在页面上</sub>
