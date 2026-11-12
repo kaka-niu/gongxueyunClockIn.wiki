@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/kaka-niu/gongxueyunClockIn@main/image/qq3.png" width="92%" alt="打卡成功：邮件通知 + 签到记录" />
+  <img src="https://cdn.jsdelivr.net/gh/kaka-niu/gongxueyunClockIn@main/image/qq.png" width="92%" alt="打卡成功：邮件通知 + 签到记录" />
 </p>
 <p align="center">
   <sub><b>打卡成功的证据链</b>：光棍节造物</sub>
