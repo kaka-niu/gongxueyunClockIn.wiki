@@ -61,7 +61,6 @@
 - [[邮件通知](https://github.com/kaka-niu/gongxueyunClockIn/wiki/Home/_edit#%E9%82%AE%E4%BB%B6%E9%80%9A%E7%9F%A5)](#邮件通知)
 - [[常见问题](https://github.com/kaka-niu/gongxueyunClockIn/wiki/Home/_edit#%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)](#常见问题)
 - [[安全与隐私](https://github.com/kaka-niu/gongxueyunClockIn/wiki/Home/_edit#%E5%AE%89%E5%85%A8%E4%B8%8E%E9%9A%90%E7%A7%81)](#安全与隐私)
-- [[风险提示](https://github.com/kaka-niu/gongxueyunClockIn/wiki/Home/_edit#%E9%A3%8E%E9%99%A9%E6%8F%90%E7%A4%BA)](#风险提示)
 - [[技术架构](https://github.com/kaka-niu/gongxueyunClockIn/wiki/Home/_edit#%E6%8A%80%E6%9C%AF%E6%9E%B6%E6%9E%84)](#技术架构)
 - [[更新日志](https://github.com/kaka-niu/gongxueyunClockIn/wiki/Home/_edit#%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97)](#更新日志)
 - [[宣传文案（可直接复制）](https://github.com/kaka-niu/gongxueyunClockIn/wiki/Home/_edit#%E5%AE%A3%E4%BC%A0%E6%96%87%E6%A1%88%E5%8F%AF%E7%9B%B4%E6%8E%A5%E5%A4%8D%E5%88%B6)](#宣传文案可直接复制)
