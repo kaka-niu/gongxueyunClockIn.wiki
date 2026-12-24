@@ -4,7 +4,7 @@
 >
 > 🌐 官网：<https://catka.gongxueyun.us.ci/>
 > 💡 需求墙（不用注册）：<https://catka.gongxueyun.us.ci/collect>
-> 💬 交流群：289606955 ｜ 客服 QQ：2769776894
+> 💬 交流群：289606955 ｜ 客服 QQ：2154335573
 
 ---
 
